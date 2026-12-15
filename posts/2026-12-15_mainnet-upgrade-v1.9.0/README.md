@@ -14,7 +14,8 @@ Gno.land mainnet was upgraded to v1.9.0 on December 15, 2026. Validators halted 
 - Version: v1.9.0, released from chain/mainnet at commit fc88fda08
 - Previous version: v1.8.1
 - Halt: block 2300800 at 09:16 UTC on December 15, 2026, set by [GovDAO proposal #22](https://gno.land/r/gov/dao:22)
-- Upgrade completed: TBD
+- Chain resumed: block 2300803 at 09:19 UTC on December 15, 2026, after 3 minutes and 24 seconds without blocks
+- Upgrade completed: 13:07 UTC on December 15, 2026
 - Tested on: Onyx, running v1.9.0-rc.2 on the same commit
 
 ## What's New
