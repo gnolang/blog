@@ -1,5 +1,5 @@
 ---
-publication_date: 2026-12-15T12:00:00Z
+publication_date: 2026-12-15T16:02:00Z
 slug: mainnet-upgrade-v1-9-0
 tags: [gnoland, ecosystem, updates, mainnet, community, blog]
 authors: [ryanlee19]
