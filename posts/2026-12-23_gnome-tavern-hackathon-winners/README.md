@@ -1,5 +1,5 @@
 ---
-publication_date: 2026-12-23T06:00:00Z
+publication_date: 2026-12-24T01:00:00Z
 slug: gnome-tavern-hackathon-winners
 tags: [gnoland, ecosystem, hackathon, community, blog]
 authors: [ryanlee19]
@@ -9,7 +9,7 @@ authors: [ryanlee19]
 
 The winners of Gnome Tavern, the Gno.land hackathon on DoraHacks, have been selected.
 
-Builders submitted 972 builds, and with so many strong entries, choosing the winners was a tough decision for the core team and judges. Thank you to everyone who built with us. The winning builds are below.
+Builders submitted 972 builds, and with so many strong entries, choosing the winners was a tough decision for the judges. Thank you to everyone who built with us. The winning builds are below.
 
 ## 1st Place ($2,000)
 
