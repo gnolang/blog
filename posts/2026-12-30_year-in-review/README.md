@@ -1,5 +1,5 @@
 ---
-publication_date: 2026-12-31T00:00:00Z
+publication_date: 2026-12-30T13:58:00Z
 slug: year-in-review-2026
 tags: [gnoland, ecosystem, updates, mainnet, community, blog]
 authors: [ryanlee19]
