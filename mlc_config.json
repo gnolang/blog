@@ -2,6 +2,12 @@
   "ignorePatterns": [
     {
       "pattern": "^https://gnolang\\.github\\.io/blog/"
+    },
+    {
+      "pattern": "^https://www\\.coingecko\\.com/"
+    },
+    {
+      "pattern": "^https://defillama\\.com/"
     }
   ]
 }

@@ -27,7 +27,7 @@ Under the hood, the work never stopped. The new B+32 tree cut disk operations by
 
 ## GNOT, the Native Token for Gno.land, Goes Live
 
-The [GNOT public auction](https://www.einpresswire.com/article/930678714/gno-land-raises-1-18-million-in-gnot-public-auction), powered by Sonar, closed with $1.18 million in total contributions. GNOT on [KuCoin Spotlight](https://x.com/kucoincom/status/2100154211090714714) was 15.54x oversubscribed, and GNOT is now listed on [Kraken](https://x.com/krakenlistings/status/2100224522180050995), [KuCoin](https://www.kucoin.com/), [HTX](https://x.com/_gnoland/status/2131328507993325966), and [MEXC](https://x.com/_gnoland/status/2131329715038540058). Gno.land is also tracked on CoinMarketCap, CoinGecko, DefiLlama, and CertiK Skynet.
+The [GNOT public auction](https://www.einpresswire.com/article/930678714/gno-land-raises-1-18-million-in-gnot-public-auction), powered by Sonar, closed with $1.18 million in total contributions. GNOT on [KuCoin Spotlight](https://x.com/kucoincom/status/2100154211090714714) was 15.54x oversubscribed, and GNOT is now listed on [Kraken](https://x.com/krakenlistings/status/2100224522180050995), [KuCoin](https://www.kucoin.com/), [HTX](https://x.com/_gnoland/status/2131328507993325966), and [MEXC](https://x.com/_gnoland/status/2131329715038540058). Gno.land is also tracked on [CoinMarketCap](https://coinmarketcap.com/currencies/gno-land/), [CoinGecko](https://www.coingecko.com/en/coins/gno-land), [DefiLlama](https://defillama.com/token/GNOT), and [CertiK Skynet](https://x.com/_gnoland/status/2127461406274711921).
 
 ## Gno.land and AI
 
