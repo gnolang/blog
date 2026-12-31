@@ -25,7 +25,7 @@ Since launch, mainnet has been upgraded several times. [v1.7.0](https://gno.land
 
 Under the hood, the work never stopped. The new B+32 tree cut disk operations by about four times per mutation, state queries got about 450 ms faster on mainnet, and deploy gas dropped by about 86% for packages with test files. The validator set grew from four at genesis to 17, and GovDAO grew to six T1 members.
 
-*GNOT transfers and new package approvals have been temporarily paused since December 25, and we’ll announce when they’re back.*
+*GNOT transfers and new package approvals have been temporarily paused since December 25, and we’ll announce when they’re enabled again.*
 
 ## GNOT, the Native Token for Gno.land, Goes Live
 
