@@ -2,6 +2,14 @@
   "ignorePatterns": [
     {
       "pattern": "^https://gnolang\\.github\\.io/blog/"
+    },
+    {
+      "pattern": "^https://www\\.coingecko\\.com/"
+    },
+    {
+      "pattern": "^https://defillama\\.com/"
     }
-  ]
+  ],
+  "retryOn429": true,
+  "aliveStatusCodes": [200, 206, 429]
 }
